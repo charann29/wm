@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>AI for Software Engineers — Weekend Mentor | Live 90-Min Workshop</title>
+<meta name="description" content="Master Cursor, Claude Code, agents & eval loops in 90 minutes. Live workshop by a builder from Google, JPMorgan & a Microsoft-acquired startup. ₹249.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://weekendmentor.in/course/ai-mastery-for-software-engineers.html">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="AI for Software Engineers — Weekend Mentor | Live 90-Min Workshop">
+<meta property="og:description" content="6 engineering workflows — Cursor, Claude Code, agents, eval loops — in 90 minutes. ₹249, refundable.">
+<meta property="og:url" content="https://weekendmentor.in/course/ai-mastery-for-software-engineers.html">
+<meta property="og:site_name" content="Weekend Mentor">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI for Software Engineers — Weekend Mentor | Live 90-Min Workshop">
+<meta name="twitter:description" content="6 engineering workflows — Cursor, Claude Code, agents, eval loops — in 90 minutes. ₹249.">
+
+<!-- Structured Data: Course -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": "AI for Software Engineers",
+  "description": "Master Cursor, Claude Code, agents and eval loops in a live 90-minute workshop for working engineers.",
+  "provider": {
+    "@type": "Organization",
+    "name": "Weekend Mentor",
+    "url": "https://weekendmentor.in"
+  },
+  "instructor": {
+    "@type": "Person",
+    "name": "Sai Charan",
+    "url": "https://www.linkedin.com/in/charann06"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "249",
+    "priceCurrency": "INR",
+    "availability": "https://schema.org/LimitedAvailability"
+  },
+  "hasCourseInstance": {
+    "@type": "CourseInstance",
+    "courseMode": "online",
+    "duration": "PT90M"
+  }
+}
+</script>
+<!-- Structured Data: Breadcrumb -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://weekendmentor.in/"},
+    {"@type": "ListItem", "position": 2, "name": "AI for Software Engineers", "item": "https://weekendmentor.in/course/ai-mastery-for-software-engineers.html"}
+  ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rethink+Sans:wght@400;500;600;700;800&family=Caveat:wght@500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --maroon: #7A1F2B;
+  --maroon-deep: #5C1620;
+  --wine: #4A0E18;
+  --wine-deep: #2E0710;
+  --maroon-faint: #F5EBEC;
+  --gold: #D4A857;
+  --gold-bright: #E8BC5E;
+  --gold-deep: #B89043;
+  --gold-faint: #F5EAC8;
+  --cream: #FDF9F3;
+  --cream-warm: #F8F1E3;
+  --line: #E8DDC9;
+  --ink: #1A0F0A;
+  --ink-mid: #4A3D34;
+  --muted: #7A6B5C;
+  --sans: 'Rethink Sans', -apple-system, sans-serif;
+  --hand: 'Caveat', cursive;
+  --mono: 'JetBrains Mono', monospace;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+html { scroll-behavior: smooth; }
+body { font-family: var(--sans); background: var(--cream); color: var(--ink); -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+a { color: inherit; text-decoration: none; }
+button { font-family: inherit; cursor: pointer; border: none; background: none; }
+.wrap { max-width: 1200px; margin: 0 auto; padding: 0 32px; }
+.wrap-narrow { max-width: 920px; margin: 0 auto; padding: 0 32px; }
+@media (max-width: 720px) { .wrap, .wrap-narrow { padding: 0 20px; } }
+h1, h2, h3 { font-family: var(--sans); font-weight: 700; letter-spacing: -0.02em; line-height: 1.05; }
+.hand { font-family: var(--hand); font-weight: 700; font-style: italic; letter-spacing: 0; }
+.eyebrow { font-family: var(--mono); font-size: 11px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: var(--maroon); display: inline-flex; align-items: center; gap: 10px; }
+.eyebrow::before { content: ""; width: 6px; height: 6px; background: var(--maroon); border-radius: 50%; }
+.eyebrow.on-dark { color: var(--gold); }
+.eyebrow.on-dark::before { background: var(--gold); }
+
+/* Topbar */
+.topbar { position: sticky; top: 0; z-index: 100; background: rgba(74, 14, 24, 0.96); backdrop-filter: blur(20px); border-bottom: 1px solid rgba(212,168,87,0.2); }
+.topbar-inner { display: flex; align-items: center; justify-content: space-between; padding: 16px 32px; max-width: 1340px; margin: 0 auto; }
+.brand { font-weight: 800; font-size: 19px; letter-spacing: -0.02em; color: var(--cream); display: flex; align-items: center; gap: 4px; }
+.brand .gold-word { color: var(--gold); }
+.brand .dot { width: 5px; height: 5px; background: var(--gold); border-radius: 50%; align-self: flex-end; margin: 0 2px 4px 1px; }
+.brand .tm { font-size: 9px; color: rgba(253,249,243,0.5); align-self: flex-start; margin-top: 4px; font-weight: 400; }
+.topbar nav { display: flex; gap: 28px; align-items: center; }
+.topbar nav a { font-size: 14px; color: rgba(253,249,243,0.75); font-weight: 500; transition: color 0.2s; }
+.topbar nav a:hover { color: var(--gold); }
+.topbar .nav-cta { font-size: 13px; color: var(--maroon-deep); background: var(--gold); padding: 11px 20px; border-radius: 999px; font-weight: 700; }
+.topbar .nav-cta:hover { background: var(--gold-bright); }
+@media (max-width: 720px) { .topbar nav a:not(.nav-cta) { display: none; } .topbar-inner { padding: 12px 20px; } .topbar .nav-cta { font-size: 12px; padding: 9px 16px; } }
+
+/* Buttons */
+.btn-gold { display: inline-flex; align-items: center; gap: 12px; padding: 18px 32px; background: var(--gold); color: var(--maroon-deep); font-weight: 700; font-size: 16px; border-radius: 999px; transition: background 0.2s, transform 0.15s, box-shadow 0.2s; box-shadow: 0 6px 24px rgba(212,168,87,0.3); }
+.btn-gold:hover { background: var(--gold-bright); transform: translateY(-2px); box-shadow: 0 10px 32px rgba(212,168,87,0.45); color: var(--maroon-deep); }
+.btn-gold .arrow { transition: transform 0.2s; font-size: 18px; }
+.btn-gold:hover .arrow { transform: translateX(4px); }
+.btn-ghost { display: inline-flex; align-items: center; gap: 8px; padding: 18px 26px; background: transparent; color: var(--cream); font-weight: 600; font-size: 14px; border-radius: 999px; border: 1.5px solid rgba(253,249,243,0.3); transition: background 0.2s, border-color 0.2s; }
+.btn-ghost:hover { background: rgba(253,249,243,0.08); border-color: var(--cream); color: var(--cream); }
+
+/* Hero */
+.hero { background: linear-gradient(180deg, var(--wine-deep) 0%, var(--wine) 60%, var(--maroon-deep) 100%); color: var(--cream); padding: 96px 0 110px; position: relative; overflow: hidden; }
+.hero::before { content: ""; position: absolute; top: -300px; right: -200px; width: 800px; height: 800px; background: radial-gradient(circle, rgba(212,168,87,0.1) 0%, transparent 65%); pointer-events: none; }
+.hero::after { content: ""; position: absolute; bottom: -200px; left: -200px; width: 600px; height: 600px; background: radial-gradient(circle, rgba(212,168,87,0.06) 0%, transparent 65%); pointer-events: none; }
+.hero-inner { position: relative; text-align: center; max-width: 900px; margin: 0 auto; }
+.hero .badge { display: inline-flex; align-items: center; gap: 10px; padding: 8px 18px; background: rgba(212,168,87,0.12); border: 1px solid rgba(212,168,87,0.35); color: var(--gold); font-family: var(--mono); font-size: 11px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; border-radius: 999px; margin-bottom: 32px; }
+.hero .badge .pulse-dot { width: 6px; height: 6px; background: var(--gold); border-radius: 50%; animation: pulse 1.8s infinite; }
+@keyframes pulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.5; transform: scale(1.3); } }
+.hero h1 { font-size: clamp(44px, 7vw, 88px); line-height: 0.96; font-weight: 800; letter-spacing: -0.035em; margin-bottom: 24px; color: var(--cream); }
+.hero h1 .hand-accent { font-family: var(--hand); font-weight: 700; color: var(--gold); font-size: 1.05em; display: inline-block; transform: rotate(-2deg); line-height: 0.9; }
+.hero .sub { font-size: 19px; line-height: 1.55; color: rgba(253,249,243,0.78); max-width: 56ch; margin: 0 auto 40px; }
+.hero-pills { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; margin-bottom: 40px; }
+.hero-pill { display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; background: rgba(253,249,243,0.06); border: 1px solid rgba(253,249,243,0.14); border-radius: 999px; font-size: 13px; color: rgba(253,249,243,0.85); font-weight: 500; }
+.hero-pill svg { width: 14px; height: 14px; color: var(--gold); }
+.hero-cta-block { display: inline-flex; align-items: center; gap: 16px; flex-wrap: wrap; justify-content: center; }
+.hero-trust { margin-top: 36px; font-family: var(--mono); font-size: 11px; color: rgba(253,249,243,0.48); letter-spacing: 0.06em; display: flex; justify-content: center; gap: 22px; flex-wrap: wrap; }
+.hero-trust strong { color: var(--gold); font-weight: 600; }
+.hero-trust .sep { color: rgba(253,249,243,0.2); }
+
+/* Hero price card */
+.hero-card { margin-top: 48px; display: inline-flex; align-items: center; gap: 16px; padding: 18px 28px; background: rgba(253,249,243,0.08); border: 1px solid rgba(212,168,87,0.3); border-radius: 16px; }
+.hero-card .price-now { font-size: 32px; font-weight: 800; color: var(--gold); letter-spacing: -0.02em; }
+.hero-card .price-was { font-family: var(--mono); font-size: 14px; color: rgba(253,249,243,0.45); text-decoration: line-through; }
+.hero-card .price-label { font-family: var(--mono); font-size: 10px; color: rgba(253,249,243,0.5); letter-spacing: 0.1em; text-transform: uppercase; }
+
+/* Dates strip */
+.dates-strip { margin-top: 24px; display: flex; justify-content: center; gap: 24px; flex-wrap: wrap; font-family: var(--mono); font-size: 11px; color: rgba(253,249,243,0.55); letter-spacing: 0.06em; }
+.dates-strip strong { color: var(--gold); font-weight: 600; }
+
+/* Section common */
+.section-head { text-align: center; margin-bottom: 56px; }
+.section-head h2 { font-size: clamp(36px, 5vw, 60px); font-weight: 800; letter-spacing: -0.03em; line-height: 1.04; margin: 18px 0 16px; }
+.section-head h2 .hand-accent { font-family: var(--hand); color: var(--maroon); font-weight: 700; font-size: 1.15em; display: inline-block; transform: rotate(-1deg); }
+.section-head .sub { font-size: 17px; color: var(--ink-mid); max-width: 56ch; margin: 0 auto; line-height: 1.6; }
+
+/* Curriculum */
+.curriculum-section { background: var(--cream); padding: 100px 0; }
+.curriculum-list { max-width: 760px; margin: 0 auto; }
+.cur-item { border-bottom: 1px solid var(--line); padding: 32px 0; display: grid; grid-template-columns: 48px 1fr; gap: 20px; align-items: start; }
+.cur-item:first-child { border-top: 1px solid var(--line); }
+.cur-num { font-family: var(--mono); font-size: 13px; font-weight: 500; color: var(--maroon); letter-spacing: 0.06em; padding-top: 2px; }
+.cur-item h3 { font-size: 20px; font-weight: 700; letter-spacing: -0.015em; margin-bottom: 4px; }
+.cur-item .cur-meta { font-family: var(--mono); font-size: 11px; color: var(--muted); letter-spacing: 0.06em; margin-bottom: 6px; }
+.cur-item .cur-desc { font-size: 14.5px; line-height: 1.55; color: var(--ink-mid); }
+.cur-inline-cta { text-align: center; margin-top: 48px; padding: 40px; background: var(--maroon-faint); border-radius: 16px; }
+.cur-inline-cta h3 { font-size: 26px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 8px; }
+.cur-inline-cta .seats { font-family: var(--mono); font-size: 12px; color: var(--muted); letter-spacing: 0.08em; margin-bottom: 20px; }
+
+/* About / founder dark section */
+.about-section { background: linear-gradient(180deg, var(--wine-deep) 0%, var(--maroon-deep) 100%); color: var(--cream); padding: 100px 0; position: relative; overflow: hidden; }
+.about-section::before { content: ""; position: absolute; top: -200px; right: -200px; width: 600px; height: 600px; background: radial-gradient(circle, rgba(212,168,87,0.08) 0%, transparent 65%); pointer-events: none; }
+.about-inner { position: relative; max-width: 760px; margin: 0 auto; }
+.founder-photo { aspect-ratio: 4/5; max-width: 320px; background: linear-gradient(180deg, #2A1A1F 0%, #0F0707 100%); border-radius: 16px; position: relative; overflow: hidden; border: 1px solid rgba(212,168,87,0.2); margin-bottom: 32px; }
+.founder-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; filter: grayscale(30%) contrast(1.05); }
+.founder-photo .stamp { position: absolute; top: 20px; right: 20px; background: var(--gold); color: var(--maroon-deep); font-family: var(--mono); font-size: 9px; letter-spacing: 0.18em; text-transform: uppercase; padding: 6px 10px; font-weight: 700; border-radius: 4px; }
+.about-inner h2 { font-size: clamp(32px, 4.5vw, 48px); font-weight: 800; letter-spacing: -0.025em; line-height: 1.08; margin-bottom: 28px; color: var(--cream); }
+.about-inner h2 .hand-accent { font-family: var(--hand); color: var(--gold); font-weight: 700; font-size: 1.15em; display: inline-block; transform: rotate(-1deg); }
+.about-inner .bio { font-size: 16px; line-height: 1.7; color: rgba(253,249,243,0.8); margin-bottom: 16px; }
+.about-inner .bio strong { color: var(--gold); font-weight: 600; }
+.about-inner .pattern-note { font-size: 15px; line-height: 1.6; color: rgba(253,249,243,0.65); margin: 24px 0 32px; padding: 20px 24px; border-left: 3px solid var(--gold); background: rgba(212,168,87,0.06); border-radius: 0 8px 8px 0; }
+.founder-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; margin: 32px 0; border-top: 1px solid rgba(212,168,87,0.2); border-bottom: 1px solid rgba(212,168,87,0.2); padding: 24px 0; }
+.founder-stats .stat { padding: 0 16px 0 0; border-right: 1px solid rgba(212,168,87,0.15); }
+.founder-stats .stat:last-child { border-right: none; }
+.founder-stats .stat-num { font-size: 32px; font-weight: 800; letter-spacing: -0.025em; color: var(--gold); line-height: 1; }
+.founder-stats .stat-label { font-family: var(--mono); font-size: 9px; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(253,249,243,0.55); margin-top: 6px; font-weight: 500; }
+@media (max-width: 640px) {
+  .founder-stats { grid-template-columns: 1fr 1fr; gap: 16px 0; }
+  .founder-stats .stat:nth-child(2) { border-right: none; }
+}
+.linkedin-btn { display: inline-flex; align-items: center; gap: 8px; padding: 14px 22px; background: transparent; color: var(--gold); font-weight: 600; font-size: 14px; border-radius: 999px; border: 1.5px solid var(--gold); transition: background 0.2s, color 0.2s; }
+.linkedin-btn:hover { background: var(--gold); color: var(--maroon-deep); }
+.linkedin-btn svg { width: 16px; height: 16px; }
+
+/* Fit check */
+.fit-section { background: var(--cream); padding: 100px 0; }
+.fit-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; max-width: 860px; margin: 0 auto; }
+@media (max-width: 640px) { .fit-grid { grid-template-columns: 1fr; } }
+.fit-col { padding: 32px; border-radius: 16px; border: 1px solid var(--line); background: #FFF; }
+.fit-col.not-for { background: var(--cream-warm); }
+.fit-col h3 { font-size: 20px; font-weight: 700; margin-bottom: 20px; letter-spacing: -0.015em; }
+.fit-col h3 .check { color: #2E7D32; }
+.fit-col h3 .cross { color: var(--maroon); }
+.fit-col ul { list-style: none; }
+.fit-col ul li { font-size: 14.5px; line-height: 1.55; color: var(--ink-mid); padding: 10px 0; border-bottom: 1px solid var(--line); display: flex; gap: 10px; align-items: baseline; }
+.fit-col ul li:last-child { border-bottom: none; }
+.fit-col ul li .icon { flex-shrink: 0; font-size: 14px; }
+
+/* Testimonials */
+.testimonials-section { background: var(--cream-warm); padding: 100px 0; }
+.testimonial-grid { margin-top: 56px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+@media (max-width: 720px) { .testimonial-grid { grid-template-columns: 1fr; } }
+.t-card { padding: 28px; background: #FFF; border-radius: 16px; border: 1px solid var(--line); }
+.t-card .stars { color: var(--gold); font-size: 14px; letter-spacing: 2px; margin-bottom: 12px; }
+.t-card .quote { font-size: 15.5px; line-height: 1.55; font-weight: 500; letter-spacing: -0.01em; margin-bottom: 20px; }
+.t-card .who { display: flex; gap: 12px; align-items: center; padding-top: 18px; border-top: 1px solid var(--line); }
+.t-card .avatar { width: 40px; height: 40px; background: var(--maroon-faint); color: var(--maroon); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 15px; }
+.t-card .name { font-size: 14px; font-weight: 600; }
+.t-card .role { font-family: var(--mono); font-size: 10px; color: var(--muted); letter-spacing: 0.06em; margin-top: 2px; }
+
+/* FAQ */
+.faq-section { background: var(--cream); padding: 100px 0; }
+.faq-list { margin-top: 48px; border-top: 1px solid var(--line); }
+.faq-item { border-bottom: 1px solid var(--line); }
+.faq-q { display: flex; justify-content: space-between; align-items: center; width: 100%; padding: 26px 0; text-align: left; font-size: 19px; font-weight: 600; letter-spacing: -0.015em; cursor: pointer; gap: 16px; color: var(--ink); }
+.faq-q::after { content: "+"; font-size: 26px; color: var(--maroon); transition: transform 0.2s; flex-shrink: 0; font-weight: 400; line-height: 1; }
+.faq-q.open::after { transform: rotate(45deg); }
+.faq-a { padding: 0 0 26px 0; font-size: 15px; line-height: 1.65; color: var(--ink-mid); max-width: 68ch; display: none; }
+.faq-a.open { display: block; }
+
+/* Final CTA */
+.final-cta { background: linear-gradient(180deg, var(--maroon-deep) 0%, var(--wine-deep) 100%); color: var(--cream); padding: 100px 0 120px; text-align: center; position: relative; overflow: hidden; }
+.final-cta::before { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse at center top, rgba(212,168,87,0.12) 0%, transparent 60%); pointer-events: none; }
+.final-cta .eyebrow { color: var(--gold); justify-content: center; position: relative; }
+.final-cta .eyebrow::before { background: var(--gold); }
+.final-cta h2 { font-size: clamp(40px, 6vw, 72px); line-height: 1.02; font-weight: 800; letter-spacing: -0.03em; max-width: 20ch; margin: 24px auto 24px; color: var(--cream); position: relative; }
+.final-cta h2 .hand-accent { font-family: var(--hand); color: var(--gold); font-weight: 700; font-size: 1.15em; display: inline-block; transform: rotate(-1deg); }
+.final-cta p { font-size: 18px; line-height: 1.6; color: rgba(253,249,243,0.78); max-width: 52ch; margin: 0 auto 36px; position: relative; }
+.final-cta .btn-gold { position: relative; }
+.final-cta .seats-note { font-family: var(--mono); font-size: 11px; color: rgba(253,249,243,0.45); letter-spacing: 0.08em; margin-top: 20px; position: relative; }
+
+/* Footer */
+.footer { background: var(--ink); color: rgba(253,249,243,0.6); padding: 64px 0 40px; }
+.footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 48px; margin-bottom: 48px; }
+@media (max-width: 720px) { .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px; } }
+.footer h4 { font-family: var(--mono); font-size: 11px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); margin-bottom: 16px; }
+.footer ul { list-style: none; }
+.footer ul li { margin-bottom: 8px; }
+.footer ul li a { font-size: 13.5px; color: rgba(253,249,243,0.7); transition: color 0.2s; }
+.footer ul li a:hover { color: var(--gold); }
+.footer .brand-block .brand-line { font-weight: 800; font-size: 22px; letter-spacing: -0.02em; margin-bottom: 16px; color: var(--cream); }
+.footer .brand-block .brand-line .gold-word { color: var(--gold); }
+.footer .brand-block p { font-size: 13.5px; line-height: 1.6; max-width: 36ch; }
+.footer-bottom { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px; font-family: var(--mono); font-size: 11px; color: rgba(253,249,243,0.4); padding-top: 32px; border-top: 1px solid rgba(253,249,243,0.08); letter-spacing: 0.04em; }
+
+/* Mobile sticky CTA bar */
+.sticky-cta { display: none; }
+@media (max-width: 720px) {
+  body { padding-bottom: 88px; }
+  .sticky-cta { display: flex; position: fixed; bottom: 0; left: 0; right: 0; z-index: 200; background: var(--wine-deep); border-top: 1px solid rgba(212,168,87,0.3); padding: 14px 20px; align-items: center; justify-content: space-between; gap: 12px; }
+  .sticky-cta .sticky-info { color: var(--cream); }
+  .sticky-cta .sticky-price { font-size: 20px; font-weight: 800; color: var(--gold); }
+  .sticky-cta .sticky-seats { font-family: var(--mono); font-size: 10px; color: rgba(253,249,243,0.5); letter-spacing: 0.06em; }
+  .sticky-cta .btn-gold { padding: 14px 24px; font-size: 14px; flex-shrink: 0; }
+  .hero { padding: 56px 0 72px; }
+  .curriculum-section, .about-section, .fit-section, .testimonials-section, .faq-section, .final-cta, .bonuses-section { padding: 64px 0; }
+  .section-head { margin-bottom: 40px; }
+}
+
+/* Bonuses */
+.bonuses-section { background: linear-gradient(180deg, var(--cream-warm) 0%, var(--cream) 100%); padding: 100px 0; }
+.bonuses-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; max-width: 960px; margin: 0 auto; }
+@media (max-width: 720px) { .bonuses-grid { grid-template-columns: 1fr; } }
+.bonus-card { background: #FFF; border: 1px solid var(--line); border-radius: 16px; padding: 28px 24px; position: relative; overflow: hidden; transition: transform 0.2s, box-shadow 0.2s; }
+.bonus-card:hover { transform: translateY(-3px); box-shadow: 0 12px 32px rgba(0,0,0,0.06); }
+.bonus-card .bonus-icon { width: 48px; height: 48px; background: var(--maroon-faint); border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 22px; margin-bottom: 16px; }
+.bonus-card .bonus-tag { position: absolute; top: 16px; right: 16px; font-family: var(--mono); font-size: 9px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #FFF; background: var(--maroon); padding: 4px 10px; border-radius: 999px; }
+.bonus-card h3 { font-size: 17px; font-weight: 700; letter-spacing: -0.015em; margin-bottom: 6px; color: var(--ink); }
+.bonus-card p { font-size: 13.5px; line-height: 1.55; color: var(--ink-mid); }
+.bonus-card .bonus-value { font-family: var(--mono); font-size: 11px; color: var(--maroon); font-weight: 600; margin-top: 12px; letter-spacing: 0.04em; }
+.bonuses-total { text-align: center; margin-top: 40px; padding: 24px; background: rgba(122,31,43,0.06); border: 1px dashed var(--maroon); border-radius: 12px; max-width: 560px; margin-left: auto; margin-right: auto; }
+.bonuses-total .total-line { font-size: 20px; font-weight: 800; color: var(--ink); letter-spacing: -0.02em; }
+.bonuses-total .total-line .gold { color: var(--maroon); }
+.bonuses-total .total-sub { font-family: var(--mono); font-size: 11px; color: var(--muted); letter-spacing: 0.06em; margin-top: 6px; }
+</style>
+</head>
+<body>
+
+<!-- Topbar -->
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="/" class="brand"><span>weekend</span><span class="gold-word">mentor</span><span class="dot"></span><span class="tm">™</span></a>
+    <nav>
+      <a href="#curriculum">Curriculum</a>
+      <a href="#about">About</a>
+      <a href="#faq">FAQ</a>
+      <a class="nav-cta" href="#enroll">32 seats · ₹249</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="enroll">
+  <div class="wrap hero-inner">
+    <div class="badge"><span class="pulse-dot"></span> Live workshop · 90 minutes</div>
+    <h1>AI for Software <span class="hand-accent">Engineers.</span></h1>
+    <p class="sub">A junior with Cursor just shipped in a day what took your team a week. They're not better engineers. They've mastered the AI loop. We teach the same six workflows — Cursor, Claude Code, agents, eval loops — in 90 minutes.</p>
+    <div class="hero-pills">
+      <div class="hero-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>90-min live on Zoom</div>
+      <div class="hero-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 12a9 9 0 11-3.5-7.1M21 5v5h-5"/></svg>7-day refund</div>
+      <div class="hero-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 4H6a2 2 0 00-2 2v12a2 2 0 002 2h12a2 2 0 002-2V9z"/><path d="M14 4v5h5"/></svg>Recording + article in 24h</div>
+      <div class="hero-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-12V5l-8-3-8 3v5c0 8 8 12 8 12z"/></svg>Certificate included</div>
+    </div>
+    <div class="hero-cta-block">
+      <a class="btn-gold" href="#enroll">Enroll now — ₹249 <span class="arrow">→</span></a>
+      <a class="btn-ghost" href="#curriculum">View curriculum</a>
+    </div>
+    <div class="hero-trust">
+      <span>By a builder at <strong>Google</strong></span>
+      <span class="sep">·</span>
+      <span><strong>JPMorgan</strong></span>
+      <span class="sep">·</span>
+      <span><strong>Microsoft-acquired startup</strong></span>
+      <span class="sep">·</span>
+      <span>AIR <strong>14</strong> ACM ICPC</span>
+    </div>
+    <div class="hero-card">
+      <div>
+        <div class="price-now">₹249</div>
+        <div class="price-label">One-time</div>
+      </div>
+      <div>
+        <div class="price-was">₹1,499</div>
+        <div class="price-label">Launch price</div>
+      </div>
+    </div>
+    <div class="dates-strip">
+      <span><strong>Sat 17 May:</strong> 11 AM · 90-min hands-on</span>
+      <span><strong>Thu 15 May:</strong> 8 PM · 60-min intro + Q&amp;A</span>
+    </div>
+  </div>
+</section>
+
+<!-- CURRICULUM -->
+<section class="curriculum-section" id="curriculum">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow" style="justify-content: center;">Curriculum</div>
+      <h2>Six engineering workflows. Junior speed, <span class="hand-accent">senior judgment.</span></h2>
+    </div>
+    <div class="curriculum-list">
+      <div class="cur-item">
+        <div class="cur-num">01</div>
+        <div>
+          <h3>Cursor &amp; Claude Code, the right way</h3>
+          <div class="cur-meta">15 min</div>
+          <p class="cur-desc">Composer mode, context selection, project rules, when to switch between Cursor and Claude Code. Stop using them like autocomplete.</p>
+        </div>
+      </div>
+      <div class="cur-item">
+        <div class="cur-num">02</div>
+        <div>
+          <h3>The spec-to-PR workflow</h3>
+          <div class="cur-meta">15 min · ship a real feature live</div>
+          <p class="cur-desc">The 4-step loop: spec → plan → implement → eval. We ship a real feature live in 15 minutes using the same loop you'll use Monday morning.</p>
+        </div>
+      </div>
+      <div class="cur-item">
+        <div class="cur-num">03</div>
+        <div>
+          <h3>Eval loops for production code</h3>
+          <div class="cur-meta">12 min</div>
+          <p class="cur-desc">AI-generated code introduces subtle regressions. Eval loops catch them before your users do. We build one live and wire it into CI.</p>
+        </div>
+      </div>
+      <div class="cur-item">
+        <div class="cur-num">04</div>
+        <div>
+          <h3>Code review at PR scale</h3>
+          <div class="cur-meta">12 min</div>
+          <p class="cur-desc">Use Claude as a senior reviewer: security holes, performance footguns, idiom drift. Review 10 PRs in the time it takes to review one.</p>
+        </div>
+      </div>
+      <div class="cur-item">
+        <div class="cur-num">05</div>
+        <div>
+          <h3>The engineer's prompt &amp; rules bank</h3>
+          <div class="cur-meta">12 min · 22 templates for Python/TS/Go/Rust</div>
+          <p class="cur-desc">22 battle-tested .cursorrules and CLAUDE.md templates for Python, TypeScript, Go, and Rust. Copy into your repo and start shipping.</p>
+        </div>
+      </div>
+      <div class="cur-item">
+        <div class="cur-num">06</div>
+        <div>
+          <h3>Your first agent for a real codebase · built live</h3>
+          <div class="cur-meta">24 min · reads repo, finds tech debt, writes migration plan</div>
+          <p class="cur-desc">We build an agent that reads your repository, identifies tech debt, and writes a migration plan. Built live, on a real codebase, together.</p>
+        </div>
+      </div>
+    </div>
+    <div class="cur-inline-cta">
+      <h3>Close the gap on the junior with Cursor.</h3>
+      <div class="seats">32 of 200 seats remaining</div>
+      <a class="btn-gold" href="#enroll">Enroll now — ₹249 <span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- BONUSES -->
+<section class="bonuses-section" id="bonuses">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow" style="justify-content: center;">Included free</div>
+      <h2>Bonuses worth <span class="hand-accent">₹5,000+</span></h2>
+      <p class="sub">Everything below is included with your ₹249 registration. No upsell required.</p>
+    </div>
+    <div class="bonuses-grid">
+      <div class="bonus-card">
+        <div class="bonus-tag">Bonus 1</div>
+        <div class="bonus-icon">⚡</div>
+        <h3>Cursor + Claude Code Cheatsheet</h3>
+        <p>The exact keybindings, settings, and prompt patterns for Cursor and Claude Code that turn a 3-hour PR into a 40-minute one. One-page, printable.</p>
+        <div class="bonus-value">Worth ₹799</div>
+      </div>
+      <div class="bonus-card">
+        <div class="bonus-tag">Bonus 2</div>
+        <div class="bonus-icon">🎥</div>
+        <h3>Full Workshop Recording</h3>
+        <p>Rewatch the entire 90-minute session — every live coding demo, every agent build, every eval loop explained. Yours for 1 full year.</p>
+        <div class="bonus-value">Worth ₹1,499</div>
+      </div>
+      <div class="bonus-card">
+        <div class="bonus-tag">Bonus 3</div>
+        <div class="bonus-icon">🧪</div>
+        <h3>Eval Loop Starter Kit</h3>
+        <p>A ready-to-run evaluation harness for testing AI-generated code — includes sample test cases, scoring rubrics, and a CI-friendly script.</p>
+        <div class="bonus-value">Worth ₹999</div>
+      </div>
+      <div class="bonus-card">
+        <div class="bonus-tag">Bonus 4</div>
+        <div class="bonus-icon">🤖</div>
+        <h3>Spec-to-PR Agent Template</h3>
+        <p>The agent pipeline we build live in the workshop — takes a spec doc and outputs a draft PR with code, tests, and commit messages. Fork and customize.</p>
+        <div class="bonus-value">Worth ₹999</div>
+      </div>
+      <div class="bonus-card">
+        <div class="bonus-tag">Bonus 5</div>
+        <div class="bonus-icon">📜</div>
+        <h3>Certificate of Completion</h3>
+        <p>A Weekend Mentor certificate delivered within 48 hours. Add it to your LinkedIn — signal to hiring managers that you ship with AI, not against it.</p>
+        <div class="bonus-value">Worth ₹499</div>
+      </div>
+      <div class="bonus-card">
+        <div class="bonus-tag">Bonus 6</div>
+        <div class="bonus-icon">💬</div>
+        <h3>Engineers Community Access</h3>
+        <p>Join the Weekend Mentor engineers WhatsApp group — prompt updates, new tool reviews, workflow tips, and early access to future workshops. Lifetime.</p>
+        <div class="bonus-value">Worth ₹299</div>
+      </div>
+    </div>
+    <div class="bonuses-total">
+      <div class="total-line">Total bonus value: <span class="gold">₹5,095</span> — yours free with ₹249</div>
+      <div class="total-sub">All bonuses delivered within 24–48 hours of the live session</div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about-section" id="about">
+  <div class="wrap">
+    <div class="about-inner">
+      <div class="founder-photo"><img src="/images/founder.png" alt="Sai Charan — Founder, Weekend Mentor" loading="lazy"><div class="stamp">Founder · Weekend Mentor</div></div>
+      <div class="eyebrow on-dark">Meet the instructor</div>
+      <h2 style="margin-top: 18px;">Shipped at Google, JPMorgan, YC, and a Microsoft-acquired AI startup. Engineer to <span class="hand-accent">engineer.</span></h2>
+      <p class="bio">I'm <strong>Sai Charan</strong>. I've written production code at 5 companies in 4 years — <strong>Google</strong> (system design &amp; APIs), <strong>JPMorgan</strong> (17× API performance improvement on credit-decisioning), <strong>ClickPe (YC W23)</strong>, and an AI startup that was <strong>acquired by Microsoft</strong>.</p>
+      <p class="bio">Today I build <strong>AI-native, multi-architecture companies for different professionals</strong> — onboarding <strong>13,000+ brands</strong> on an analytical platform and growing them to <strong>200x of their existing revenues</strong>. I ranked <strong>AIR 14 in ACM ICPC</strong> out of 8,000+ teams — top 0.17%.</p>
+      <div class="pattern-note">The pattern I saw at every company: senior engineers aren't threatened by AI tools — they're <strong>bottlenecked by not adopting them</strong>. The juniors who learned the loop are shipping circles around them. This workshop closes that gap.</div>
+      <div class="founder-stats">
+        <div class="stat"><div class="stat-num">17×</div><div class="stat-label">API perf · JPMC</div></div>
+        <div class="stat"><div class="stat-num">AIR 14</div><div class="stat-label">ACM ICPC</div></div>
+        <div class="stat"><div class="stat-num">8+</div><div class="stat-label">Products shipped</div></div>
+        <div class="stat"><div class="stat-num">500K+</div><div class="stat-label">Events/mo at scale</div></div>
+      </div>
+      <a class="linkedin-btn" href="https://www.linkedin.com/in/charann06" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+        View LinkedIn
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FIT CHECK -->
+<section class="fit-section" id="fit">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow" style="justify-content: center;">Fit check</div>
+      <h2>Is this <span class="hand-accent">for you?</span></h2>
+    </div>
+    <div class="fit-grid">
+      <div class="fit-col">
+        <h3><span class="check">✓</span> This is for you if</h3>
+        <ul>
+          <li><span class="icon">✓</span> You're a working engineer with 3+ years shipping production code</li>
+          <li><span class="icon">✓</span> You've tried Cursor or Copilot but only use 20% of what it can do</li>
+          <li><span class="icon">✓</span> Juniors with AI tools are shipping faster than you and it bothers you</li>
+          <li><span class="icon">✓</span> You want eval loops and workflows, not vibes and hype</li>
+          <li><span class="icon">✓</span> You're comfortable with terminal and Git</li>
+        </ul>
+      </div>
+      <div class="fit-col not-for">
+        <h3><span class="cross">✗</span> Not for you if</h3>
+        <ul>
+          <li><span class="icon">✗</span> You're a beginner still learning to code</li>
+          <li><span class="icon">✗</span> You want a deep dive into LLM internals and transformer architecture</li>
+          <li><span class="icon">✗</span> You're convinced AI-generated code is cheating</li>
+          <li><span class="icon">✗</span> You work on an exotic stack where Python, TypeScript, and Go won't translate</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials-section">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow" style="justify-content: center;">From attendees</div>
+      <h2>What engineers are <span class="hand-accent">saying.</span></h2>
+    </div>
+    <div class="testimonial-grid">
+      <div class="t-card">
+        <div class="stars">★★★★★</div>
+        <p class="quote">"The spec-to-PR loop unlocked a whole gear I didn't know I had. Genuine 3× on feature velocity — and the code is cleaner."</p>
+        <div class="who"><div class="avatar">N</div><div><div class="name">Nikhil R.</div><div class="role">Sr Engineer · Series B startup</div></div></div>
+      </div>
+      <div class="t-card">
+        <div class="stars">★★★★★</div>
+        <p class="quote">"The eval loop bit alone was worth more than ₹249. We caught a regression in staging that would have cost us a weekend."</p>
+        <div class="who"><div class="avatar">P</div><div><div class="name">Priyam G.</div><div class="role">Staff Engineer</div></div></div>
+      </div>
+      <div class="t-card">
+        <div class="stars">★★★★★</div>
+        <p class="quote">"No 'future of engineering' hype. Just the workflow loop, the rules files, and a working agent at the end. Exactly what I needed."</p>
+        <div class="who"><div class="avatar">A</div><div><div class="name">Ankit J.</div><div class="role">Backend · Fintech</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq-section" id="faq">
+  <div class="wrap-narrow">
+    <div class="section-head" style="text-align: left;"><div class="eyebrow">FAQ</div><h2>The <span class="hand-accent">honest</span> questions.</h2></div>
+    <div class="faq-list">
+      <div class="faq-item"><button class="faq-q">What's the difference between Thursday and Saturday?</button><div class="faq-a">Thursday (15 May, 8 PM) is the intro masterclass — 60 minutes of overview, demos, and Q&amp;A. Saturday (17 May, 11 AM) is the full hands-on workshop — 90 minutes building real workflows on your machine. They are not the same content. Pick whichever fits your schedule, or attend both.</div></div>
+      <div class="faq-item"><button class="faq-q">Do I get the recording and article?</button><div class="faq-a">Yes — within 24 hours of the Saturday session, you get a written article summarising what we covered, plus the full recording. Yours for 1 year.</div></div>
+      <div class="faq-item"><button class="faq-q">Should I bring my own codebase?</button><div class="faq-a">Optional but recommended. We'll work on a demo repo during the workshop, but every workflow is designed so you can run it on your own code immediately after. If you have a repo you want to try the agent on, have it cloned and ready.</div></div>
+      <div class="faq-item"><button class="faq-q">I don't use Cursor — I use VS Code / Neovim / JetBrains. Will this still apply?</button><div class="faq-a">Yes. Cursor is one of two tools we cover — the other is Claude Code, which runs in any terminal. The workflows (spec-to-PR, eval loops, prompt banks) are tool-agnostic. If you use Copilot or Cody, the patterns translate directly.</div></div>
+      <div class="faq-item"><button class="faq-q">Is the ₹249 refundable?</button><div class="faq-a">Yes. Attend the workshop live. If it wasn't worth ₹249, email within 7 days for a full refund — no questions asked.</div></div>
+      <div class="faq-item"><button class="faq-q">Will there be an upsell?</button><div class="faq-a">Yes, and we'll be straight about it. The last 10 minutes of the main workshop introduce our 4-week deeper program (₹1,499). Zero pressure. The 90-minute workshop stands entirely on its own.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta">
+  <div class="wrap-narrow">
+    <div class="eyebrow">Enroll now</div>
+    <h2>The junior with Cursor is already <span class="hand-accent">shipping faster.</span></h2>
+    <p>32 of 200 seats remaining. ₹249, refundable. Live this weekend.</p>
+    <a class="btn-gold" href="#enroll">Enroll now — ₹249 <span class="arrow">→</span></a>
+    <div class="seats-note">32 of 200 seats · 7-day refund guarantee</div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="brand-block">
+        <div class="brand-line">weekend<span class="gold-word">mentor</span>.</div>
+        <p>Live AI workshops for software engineers. Built by a builder, not a content creator.</p>
+      </div>
+      <div>
+        <h4>Workshops</h4>
+        <ul>
+          <li><a href="/course/ai-mastery-for-software-engineers.html">For engineers</a></li>
+          <li><a href="/course/ai-mastery-for-working-professionals.html">For working pros</a></li>
+          <li><a href="/course/ai-mastery-for-chartered-accountants.html">For CAs</a></li>
+          <li><a href="/course/ai-mastery-for-finance-professionals.html">For finance pros</a></li>
+          <li><a href="/course/ai-mastery-for-marketers.html">For marketers</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#about">Instructor</a></li>
+          <li><a href="https://www.linkedin.com/in/charann06" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#">Privacy</a></li>
+          <li><a href="#">Terms</a></li>
+          <li><a href="#">Refund policy</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Weekend Mentor</span>
+      <span>Built in Hyderabad · Shipped on weekends</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Mobile sticky CTA bar -->
+<div class="sticky-cta">
+  <div class="sticky-info">
+    <div class="sticky-price">₹249</div>
+    <div class="sticky-seats">32 seats left</div>
+  </div>
+  <a class="btn-gold" href="#enroll">Enroll now <span class="arrow">→</span></a>
+</div>
+
+<script>
+document.addEventListener('click', (e) => {
+  if (e.target.classList.contains('faq-q')) {
+    e.target.classList.toggle('open');
+    e.target.nextElementSibling.classList.toggle('open');
+  }
+});
+</script>
+
+<script src="/enroll.js"></script>
+</body>
+</html>

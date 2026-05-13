@@ -1,0 +1,1916 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Weekend Mentor — Live AI Workshops for Working Professionals</title>
+  <meta name="description"
+    content="Live AI workshops built for your profession. Skill up in 90 minutes on a weekend, from a builder who's shipped at Google, JPMorgan, and a Microsoft-acquired startup.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://weekendmentor.in/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Weekend Mentor — Live AI Workshops for Working Professionals">
+  <meta property="og:description"
+    content="Live AI workshops built for your profession. Skill up in 90 minutes on a weekend, from a builder who's shipped at Google, JPMorgan, and a Microsoft-acquired startup.">
+  <meta property="og:url" content="https://weekendmentor.in/">
+  <meta property="og:site_name" content="Weekend Mentor">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Weekend Mentor — Live AI Workshops for Working Professionals">
+  <meta name="twitter:description"
+    content="Live AI workshops built for your profession. Skill up in 90 minutes on a weekend.">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Weekend Mentor",
+  "url": "https://weekendmentor.in",
+  "description": "Live AI workshops built for working professionals.",
+  "founder": {
+    "@type": "Person",
+    "name": "Charan",
+    "url": "https://www.linkedin.com/in/charann06"
+  }
+}
+</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "AI Workshops",
+  "itemListElement": [
+    {"@type":"ListItem","position":1,"url":"https://weekendmentor.in/course/ai-mastery-for-chartered-accountants.html","name":"AI for Chartered Accountants"},
+    {"@type":"ListItem","position":2,"url":"https://weekendmentor.in/course/ai-mastery-for-finance-professionals.html","name":"AI for Finance Professionals"},
+    {"@type":"ListItem","position":3,"url":"https://weekendmentor.in/course/ai-mastery-for-marketers.html","name":"AI for Marketers"},
+    {"@type":"ListItem","position":4,"url":"https://weekendmentor.in/course/ai-mastery-for-working-professionals.html","name":"AI for Working Professionals"},
+    {"@type":"ListItem","position":5,"url":"https://weekendmentor.in/course/ai-mastery-for-software-engineers.html","name":"AI for Software Engineers"}
+  ]
+}
+</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Rethink+Sans:wght@400;500;600;700;800&family=Caveat:wght@500;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+
+  <style>
+    :root {
+      --maroon: #7A1F2B;
+      --maroon-deep: #5C1620;
+      --wine: #4A0E18;
+      --wine-deep: #2E0710;
+      --maroon-faint: #F5EBEC;
+      --gold: #D4A857;
+      --gold-bright: #E8BC5E;
+      --gold-deep: #B89043;
+      --gold-faint: #F5EAC8;
+      --cream: #FDF9F3;
+      --cream-warm: #F8F1E3;
+      --line: #E8DDC9;
+      --ink: #1A0F0A;
+      --ink-mid: #4A3D34;
+      --muted: #7A6B5C;
+      --sans: 'Rethink Sans', -apple-system, sans-serif;
+      --hand: 'Caveat', cursive;
+      --mono: 'JetBrains Mono', monospace;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--sans);
+      background: var(--cream);
+      color: var(--ink);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+    }
+
+    .wrap {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+
+    .wrap-narrow {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+
+    @media (max-width: 720px) {
+
+      .wrap,
+      .wrap-narrow {
+        padding: 0 20px;
+      }
+    }
+
+    h1,
+    h2,
+    h3 {
+      font-family: var(--sans);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.05;
+    }
+
+    .hand {
+      font-family: var(--hand);
+      font-weight: 700;
+      font-style: italic;
+      letter-spacing: 0;
+    }
+
+    .eyebrow {
+      font-family: var(--mono);
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--maroon);
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      background: var(--maroon);
+      border-radius: 50%;
+    }
+
+    .eyebrow.on-dark {
+      color: var(--gold);
+    }
+
+    .eyebrow.on-dark::before {
+      background: var(--gold);
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(74, 14, 24, 0.96);
+      backdrop-filter: blur(20px);
+      border-bottom: 1px solid rgba(212, 168, 87, 0.2);
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 32px;
+      max-width: 1340px;
+      margin: 0 auto;
+    }
+
+    .brand {
+      font-weight: 800;
+      font-size: 19px;
+      letter-spacing: -0.02em;
+      color: var(--cream);
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .brand .gold-word {
+      color: var(--gold);
+    }
+
+    .brand .dot {
+      width: 5px;
+      height: 5px;
+      background: var(--gold);
+      border-radius: 50%;
+      align-self: flex-end;
+      margin: 0 2px 4px 1px;
+    }
+
+    .brand .tm {
+      font-size: 9px;
+      color: rgba(253, 249, 243, 0.5);
+      align-self: flex-start;
+      margin-top: 4px;
+      font-weight: 400;
+    }
+
+    .topbar nav {
+      display: flex;
+      gap: 28px;
+      align-items: center;
+    }
+
+    .topbar nav a {
+      font-size: 14px;
+      color: rgba(253, 249, 243, 0.75);
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    .topbar nav a:hover {
+      color: var(--gold);
+    }
+
+    .topbar .nav-cta {
+      font-size: 13px;
+      color: var(--maroon-deep);
+      background: var(--gold);
+      padding: 11px 20px;
+      border-radius: 999px;
+      font-weight: 700;
+    }
+
+    .topbar .nav-cta:hover {
+      background: var(--gold-bright);
+    }
+
+    @media (max-width: 720px) {
+      .topbar nav a:not(.nav-cta) {
+        display: none;
+      }
+
+      .topbar-inner {
+        padding: 12px 20px;
+      }
+
+      .topbar .nav-cta {
+        font-size: 12px;
+        padding: 9px 16px;
+      }
+    }
+
+    .hero {
+      background: linear-gradient(180deg, var(--wine-deep) 0%, var(--wine) 60%, var(--maroon-deep) 100%);
+      color: var(--cream);
+      padding: 96px 0 110px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: -300px;
+      right: -200px;
+      width: 800px;
+      height: 800px;
+      background: radial-gradient(circle, rgba(212, 168, 87, 0.1) 0%, transparent 65%);
+      pointer-events: none;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      bottom: -200px;
+      left: -200px;
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(circle, rgba(212, 168, 87, 0.06) 0%, transparent 65%);
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      position: relative;
+      text-align: center;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .hero .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 18px;
+      background: rgba(212, 168, 87, 0.12);
+      border: 1px solid rgba(212, 168, 87, 0.35);
+      color: var(--gold);
+      font-family: var(--mono);
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      border-radius: 999px;
+      margin-bottom: 32px;
+    }
+
+    .hero .badge .pulse-dot {
+      width: 6px;
+      height: 6px;
+      background: var(--gold);
+      border-radius: 50%;
+      animation: pulse 1.8s infinite;
+    }
+
+    @keyframes pulse {
+
+      0%,
+      100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+
+      50% {
+        opacity: 0.5;
+        transform: scale(1.3);
+      }
+    }
+
+    .hero h1 {
+      font-size: clamp(44px, 7vw, 88px);
+      line-height: 0.96;
+      font-weight: 800;
+      letter-spacing: -0.035em;
+      margin-bottom: 24px;
+      color: var(--cream);
+    }
+
+    .hero h1 .hand-accent {
+      font-family: var(--hand);
+      font-weight: 700;
+      color: var(--gold);
+      font-size: 1.05em;
+      display: inline-block;
+      transform: rotate(-2deg);
+      line-height: 0.9;
+    }
+
+    .hero .sub {
+      font-size: 19px;
+      line-height: 1.55;
+      color: rgba(253, 249, 243, 0.78);
+      max-width: 56ch;
+      margin: 0 auto 40px;
+    }
+
+    .hero-pills {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 40px;
+    }
+
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      background: rgba(253, 249, 243, 0.06);
+      border: 1px solid rgba(253, 249, 243, 0.14);
+      border-radius: 999px;
+      font-size: 13px;
+      color: rgba(253, 249, 243, 0.85);
+      font-weight: 500;
+    }
+
+    .hero-pill svg {
+      width: 14px;
+      height: 14px;
+      color: var(--gold);
+    }
+
+    .btn-gold {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      padding: 18px 32px;
+      background: var(--gold);
+      color: var(--maroon-deep);
+      font-weight: 700;
+      font-size: 16px;
+      border-radius: 999px;
+      transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+      box-shadow: 0 6px 24px rgba(212, 168, 87, 0.3);
+    }
+
+    .btn-gold:hover {
+      background: var(--gold-bright);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 32px rgba(212, 168, 87, 0.45);
+      color: var(--maroon-deep);
+    }
+
+    .btn-gold .arrow {
+      transition: transform 0.2s;
+      font-size: 18px;
+    }
+
+    .btn-gold:hover .arrow {
+      transform: translateX(4px);
+    }
+
+    .btn-ghost {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 18px 26px;
+      background: transparent;
+      color: var(--cream);
+      font-weight: 600;
+      font-size: 14px;
+      border-radius: 999px;
+      border: 1.5px solid rgba(253, 249, 243, 0.3);
+      transition: background 0.2s, border-color 0.2s;
+    }
+
+    .btn-ghost:hover {
+      background: rgba(253, 249, 243, 0.08);
+      border-color: var(--cream);
+      color: var(--cream);
+    }
+
+    .hero-cta-block {
+      display: inline-flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .hero-trust {
+      margin-top: 36px;
+      font-family: var(--mono);
+      font-size: 11px;
+      color: rgba(253, 249, 243, 0.48);
+      letter-spacing: 0.06em;
+      display: flex;
+      justify-content: center;
+      gap: 22px;
+      flex-wrap: wrap;
+    }
+
+    .hero-trust strong {
+      color: var(--gold);
+      font-weight: 600;
+    }
+
+    .hero-trust .sep {
+      color: rgba(253, 249, 243, 0.2);
+    }
+
+    .courses-section {
+      background: var(--cream);
+      padding: 100px 0;
+    }
+
+    .section-head {
+      text-align: center;
+      margin-bottom: 56px;
+    }
+
+    .section-head h2 {
+      font-size: clamp(36px, 5vw, 60px);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.04;
+      margin: 18px 0 16px;
+    }
+
+    .section-head h2 .hand-accent {
+      font-family: var(--hand);
+      color: var(--maroon);
+      font-weight: 700;
+      font-size: 1.15em;
+      display: inline-block;
+      transform: rotate(-1deg);
+    }
+
+    .section-head .sub {
+      font-size: 17px;
+      color: var(--ink-mid);
+      max-width: 56ch;
+      margin: 0 auto;
+      line-height: 1.6;
+    }
+
+    .course-tabs {
+      display: flex;
+      justify-content: center;
+      gap: 6px;
+      margin-bottom: 40px;
+      flex-wrap: wrap;
+    }
+
+    .course-tab {
+      padding: 10px 18px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink-mid);
+      border-radius: 999px;
+      background: transparent;
+      border: 1px solid var(--line);
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .course-tab:hover {
+      color: var(--maroon);
+      border-color: var(--maroon);
+    }
+
+    .course-tab.active {
+      background: var(--maroon);
+      color: var(--cream);
+      border-color: var(--maroon);
+    }
+
+    .course-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    @media (max-width: 960px) {
+      .course-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 640px) {
+      .course-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .course-card {
+      background: #FFF;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+      cursor: pointer;
+      position: relative;
+    }
+
+    .course-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 48px rgba(74, 14, 24, 0.12);
+      border-color: var(--maroon);
+    }
+
+    .course-card .card-image {
+      height: 200px;
+      position: relative;
+      display: flex;
+      align-items: end;
+      padding: 24px;
+      overflow: hidden;
+      color: var(--cream);
+    }
+
+    .course-card .card-image::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+
+    .course-card.ca .card-image {
+      background: linear-gradient(135deg, #5C1620 0%, #7A1F2B 100%);
+    }
+
+    .course-card.ca .card-image::before {
+      background: radial-gradient(circle at top right, rgba(212, 168, 87, 0.15), transparent 60%);
+    }
+
+    .course-card.finance .card-image {
+      background: linear-gradient(135deg, #2E0710 0%, #5C1620 100%);
+    }
+
+    .course-card.finance .card-image::before {
+      background: radial-gradient(circle at top right, rgba(212, 168, 87, 0.18), transparent 60%);
+    }
+
+    .course-card.marketer .card-image {
+      background: linear-gradient(135deg, #7A1F2B 0%, #B89043 100%);
+    }
+
+    .course-card.marketer .card-image::before {
+      background: radial-gradient(circle at bottom left, rgba(74, 14, 24, 0.3), transparent 60%);
+    }
+
+    .course-card.professional .card-image {
+      background: linear-gradient(135deg, #1A0F0A 0%, #5C1620 100%);
+    }
+
+    .course-card.professional .card-image::before {
+      background: radial-gradient(circle at top right, rgba(212, 168, 87, 0.15), transparent 60%);
+    }
+
+    .course-card.engineer .card-image {
+      background: linear-gradient(135deg, #1A0F0A 0%, #2C1F18 50%, #5C1620 100%);
+    }
+
+    .course-card.engineer .card-image::before {
+      background: radial-gradient(circle at center, rgba(212, 168, 87, 0.12), transparent 65%);
+    }
+
+    .course-card .card-image .icon-block {
+      position: absolute;
+      top: 20px;
+      left: 24px;
+      width: 44px;
+      height: 44px;
+      background: rgba(253, 249, 243, 0.1);
+      border: 1px solid rgba(253, 249, 243, 0.15);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      backdrop-filter: blur(8px);
+    }
+
+    .course-card .card-image .icon-block svg {
+      width: 22px;
+      height: 22px;
+      color: var(--gold);
+      stroke: var(--gold);
+      fill: none;
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .course-card .card-image h3 {
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.05;
+      color: var(--cream);
+      position: relative;
+      z-index: 1;
+    }
+
+    .course-card .card-image h3 .h-accent {
+      font-family: var(--hand);
+      color: var(--gold);
+      font-size: 1.1em;
+      font-weight: 700;
+      display: inline-block;
+    }
+
+    .course-card .card-image .new-tag {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      background: var(--gold);
+      color: var(--maroon-deep);
+      font-family: var(--mono);
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      padding: 5px 10px;
+      border-radius: 999px;
+      text-transform: uppercase;
+    }
+
+    .course-card .card-body {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .course-card .meta-row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+      font-family: var(--mono);
+      font-size: 10px;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      text-transform: uppercase;
+    }
+
+    .course-card .meta-row .pill {
+      padding: 4px 9px;
+      background: var(--cream-warm);
+      border-radius: 999px;
+      font-weight: 500;
+    }
+
+    .course-card .meta-row .pill.live {
+      background: var(--maroon-faint);
+      color: var(--maroon);
+    }
+
+    .course-card .desc {
+      font-size: 14px;
+      line-height: 1.55;
+      color: var(--ink-mid);
+      margin-bottom: 20px;
+      flex: 1;
+    }
+
+    .course-card .footer-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+    }
+
+    .course-card .price-block {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+    }
+
+    .course-card .price-now {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--ink);
+      letter-spacing: -0.02em;
+    }
+
+    .course-card .price-was {
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--muted);
+      text-decoration: line-through;
+    }
+
+    .course-card .view-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--maroon);
+      font-size: 13px;
+      font-weight: 700;
+      transition: gap 0.2s;
+    }
+
+    .course-card:hover .view-link {
+      gap: 10px;
+    }
+
+    .why-section {
+      background: var(--maroon-faint);
+      padding: 100px 0;
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-top: 56px;
+    }
+
+    @media (max-width: 960px) {
+      .why-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .why-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .why-card {
+      padding: 32px;
+      background: #FFF;
+      border-radius: 16px;
+      border: 1px solid var(--line);
+      transition: border-color 0.2s, transform 0.2s;
+    }
+
+    .why-card:hover {
+      border-color: var(--maroon);
+      transform: translateY(-2px);
+    }
+
+    .why-card .icon {
+      width: 48px;
+      height: 48px;
+      background: var(--maroon-deep);
+      color: var(--gold);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+    }
+
+    .why-card .icon svg {
+      width: 22px;
+      height: 22px;
+    }
+
+    .why-card h3 {
+      font-size: 19px;
+      font-weight: 700;
+      margin-bottom: 10px;
+      letter-spacing: -0.015em;
+    }
+
+    .why-card p {
+      font-size: 14.5px;
+      line-height: 1.6;
+      color: var(--ink-mid);
+    }
+
+    .who-section {
+      background: var(--cream);
+      padding: 100px 0;
+    }
+
+    .audience-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0;
+      margin-top: 56px;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      overflow: hidden;
+      background: #FFF;
+    }
+
+    @media (max-width: 960px) {
+      .audience-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .audience-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .audience-cell {
+      padding: 32px 28px;
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .audience-cell:nth-child(3n) {
+      border-right: none;
+    }
+
+    .audience-cell:nth-last-child(-n+3) {
+      border-bottom: none;
+    }
+
+    @media (max-width: 960px) {
+      .audience-cell {
+        border-right: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+      }
+
+      .audience-cell:nth-child(2n) {
+        border-right: none;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .audience-cell {
+        border-right: none;
+      }
+    }
+
+    .audience-cell h3 {
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 8px;
+      letter-spacing: -0.015em;
+      color: var(--maroon);
+    }
+
+    .audience-cell p {
+      font-size: 14px;
+      line-height: 1.55;
+      color: var(--ink-mid);
+    }
+
+    .founder-section {
+      background: linear-gradient(180deg, var(--wine-deep) 0%, var(--maroon-deep) 100%);
+      color: var(--cream);
+      padding: 100px 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .founder-section::before {
+      content: "";
+      position: absolute;
+      top: -200px;
+      right: -200px;
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(circle, rgba(212, 168, 87, 0.08) 0%, transparent 65%);
+      pointer-events: none;
+    }
+
+    .founder-grid {
+      display: grid;
+      grid-template-columns: 0.85fr 1fr;
+      gap: 64px;
+      align-items: center;
+      margin-top: 48px;
+      position: relative;
+    }
+
+    @media (max-width: 960px) {
+      .founder-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+    }
+
+    .founder-photo {
+      aspect-ratio: 4/5;
+      background: linear-gradient(180deg, #2A1A1F 0%, #0F0707 100%);
+      border-radius: 16px;
+      position: relative;
+      overflow: hidden;
+      border: 1px solid rgba(212, 168, 87, 0.2);
+    }
+
+    .founder-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+      filter: contrast(1.05) brightness(1.02);
+    }
+
+    .founder-photo .stamp {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      background: var(--gold);
+      color: var(--maroon-deep);
+      font-family: var(--mono);
+      font-size: 9px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      padding: 6px 10px;
+      font-weight: 700;
+      border-radius: 4px;
+    }
+
+    .founder-content h2 {
+      font-size: clamp(32px, 4.5vw, 52px);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.04;
+      margin-bottom: 24px;
+      color: var(--cream);
+    }
+
+    .founder-content h2 .hand-accent {
+      font-family: var(--hand);
+      color: var(--gold);
+      font-size: 1.15em;
+      font-weight: 700;
+      display: inline-block;
+      transform: rotate(-1deg);
+    }
+
+    .founder-content .bio {
+      font-size: 16px;
+      line-height: 1.7;
+      color: rgba(253, 249, 243, 0.8);
+      margin-bottom: 24px;
+    }
+
+    .founder-content .bio strong {
+      color: var(--gold);
+      font-weight: 600;
+    }
+
+    .founder-stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0;
+      margin: 32px 0;
+      border-top: 1px solid rgba(212, 168, 87, 0.2);
+      border-bottom: 1px solid rgba(212, 168, 87, 0.2);
+      padding: 24px 0;
+    }
+
+    .founder-stats .stat {
+      padding: 0 16px 0 0;
+      border-right: 1px solid rgba(212, 168, 87, 0.15);
+    }
+
+    .founder-stats .stat:last-child {
+      border-right: none;
+    }
+
+    .founder-stats .stat-num {
+      font-size: 32px;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      color: var(--gold);
+      line-height: 1;
+    }
+
+    .founder-stats .stat-label {
+      font-family: var(--mono);
+      font-size: 9px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(253, 249, 243, 0.55);
+      margin-top: 6px;
+      font-weight: 500;
+    }
+
+    @media (max-width: 640px) {
+      .founder-stats {
+        grid-template-columns: 1fr 1fr;
+        gap: 16px 0;
+      }
+
+      .founder-stats .stat:nth-child(2) {
+        border-right: none;
+      }
+    }
+
+    .founder-cta-row {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .linkedin-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 22px;
+      background: transparent;
+      color: var(--gold);
+      font-weight: 600;
+      font-size: 14px;
+      border-radius: 999px;
+      border: 1.5px solid var(--gold);
+      transition: background 0.2s, color 0.2s;
+    }
+
+    .linkedin-btn:hover {
+      background: var(--gold);
+      color: var(--maroon-deep);
+    }
+
+    .linkedin-btn svg {
+      width: 16px;
+      height: 16px;
+    }
+
+    .testimonials-section {
+      background: var(--cream-warm);
+      padding: 100px 0;
+    }
+
+    .testimonial-grid {
+      margin-top: 56px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    @media (max-width: 720px) {
+      .testimonial-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .t-card {
+      padding: 28px;
+      background: #FFF;
+      border-radius: 16px;
+      border: 1px solid var(--line);
+    }
+
+    .t-card .stars {
+      color: var(--gold);
+      font-size: 14px;
+      letter-spacing: 2px;
+      margin-bottom: 12px;
+    }
+
+    .t-card .quote {
+      font-size: 15.5px;
+      line-height: 1.55;
+      font-weight: 500;
+      letter-spacing: -0.01em;
+      margin-bottom: 20px;
+    }
+
+    .t-card .who {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+    }
+
+    .t-card .avatar {
+      width: 40px;
+      height: 40px;
+      background: var(--maroon-faint);
+      color: var(--maroon);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 15px;
+    }
+
+    .t-card .name {
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .t-card .role {
+      font-family: var(--mono);
+      font-size: 10px;
+      color: var(--muted);
+      letter-spacing: 0.06em;
+      margin-top: 2px;
+    }
+
+    .students-count-strip {
+      margin-top: 64px;
+      text-align: center;
+      padding-top: 40px;
+      border-top: 1px solid var(--line);
+    }
+
+    .students-count-strip .num {
+      font-size: clamp(48px, 7vw, 88px);
+      font-weight: 800;
+      color: var(--maroon);
+      letter-spacing: -0.04em;
+      line-height: 1;
+      display: block;
+    }
+
+    .students-count-strip .label {
+      font-family: var(--mono);
+      font-size: 13px;
+      color: var(--ink-mid);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-top: 12px;
+      font-weight: 500;
+    }
+
+    .faq-section {
+      background: var(--cream);
+      padding: 100px 0;
+    }
+
+    .faq-list {
+      margin-top: 48px;
+      border-top: 1px solid var(--line);
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--line);
+    }
+
+    .faq-q {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 100%;
+      padding: 26px 0;
+      text-align: left;
+      font-size: 19px;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+      cursor: pointer;
+      gap: 16px;
+      color: var(--ink);
+    }
+
+    .faq-q::after {
+      content: "+";
+      font-size: 26px;
+      color: var(--maroon);
+      transition: transform 0.2s;
+      flex-shrink: 0;
+      font-weight: 400;
+      line-height: 1;
+    }
+
+    .faq-q.open::after {
+      transform: rotate(45deg);
+    }
+
+    .faq-a {
+      padding: 0 0 26px 0;
+      font-size: 15px;
+      line-height: 1.65;
+      color: var(--ink-mid);
+      max-width: 68ch;
+      display: none;
+    }
+
+    .faq-a.open {
+      display: block;
+    }
+
+    .final-cta {
+      background: linear-gradient(180deg, var(--maroon-deep) 0%, var(--wine-deep) 100%);
+      color: var(--cream);
+      padding: 100px 0 120px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .final-cta::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at center top, rgba(212, 168, 87, 0.12) 0%, transparent 60%);
+      pointer-events: none;
+    }
+
+    .final-cta .eyebrow {
+      color: var(--gold);
+      justify-content: center;
+      position: relative;
+    }
+
+    .final-cta .eyebrow::before {
+      background: var(--gold);
+    }
+
+    .final-cta h2 {
+      font-size: clamp(40px, 6vw, 72px);
+      line-height: 1.02;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      max-width: 20ch;
+      margin: 24px auto 24px;
+      color: var(--cream);
+      position: relative;
+    }
+
+    .final-cta h2 .hand-accent {
+      font-family: var(--hand);
+      color: var(--gold);
+      font-weight: 700;
+      font-size: 1.15em;
+      display: inline-block;
+      transform: rotate(-1deg);
+    }
+
+    .final-cta p {
+      font-size: 18px;
+      line-height: 1.6;
+      color: rgba(253, 249, 243, 0.78);
+      max-width: 52ch;
+      margin: 0 auto 36px;
+      position: relative;
+    }
+
+    .final-cta .btn-gold {
+      position: relative;
+    }
+
+    .footer {
+      background: var(--ink);
+      color: rgba(253, 249, 243, 0.6);
+      padding: 64px 0 40px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1fr;
+      gap: 48px;
+      margin-bottom: 48px;
+    }
+
+    @media (max-width: 720px) {
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 32px;
+      }
+    }
+
+    .footer h4 {
+      font-family: var(--mono);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 16px;
+    }
+
+    .footer ul {
+      list-style: none;
+    }
+
+    .footer ul li {
+      margin-bottom: 8px;
+    }
+
+    .footer ul li a {
+      font-size: 13.5px;
+      color: rgba(253, 249, 243, 0.7);
+      transition: color 0.2s;
+    }
+
+    .footer ul li a:hover {
+      color: var(--gold);
+    }
+
+    .footer .brand-block .brand-line {
+      font-weight: 800;
+      font-size: 22px;
+      letter-spacing: -0.02em;
+      margin-bottom: 16px;
+      color: var(--cream);
+    }
+
+    .footer .brand-block .brand-line .gold-word {
+      color: var(--gold);
+    }
+
+    .footer .brand-block p {
+      font-size: 13.5px;
+      line-height: 1.6;
+      max-width: 36ch;
+    }
+
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-family: var(--mono);
+      font-size: 11px;
+      color: rgba(253, 249, 243, 0.4);
+      padding-top: 32px;
+      border-top: 1px solid rgba(253, 249, 243, 0.08);
+      letter-spacing: 0.04em;
+    }
+
+    @media (max-width: 720px) {
+      .hero {
+        padding: 56px 0 72px;
+      }
+
+      .courses-section,
+      .why-section,
+      .who-section,
+      .founder-section,
+      .testimonials-section,
+      .faq-section,
+      .final-cta {
+        padding: 64px 0;
+      }
+
+      .section-head {
+        margin-bottom: 40px;
+      }
+
+      .why-grid,
+      .testimonial-grid {
+        margin-top: 40px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="/" class="brand"><span>weekend</span><span class="gold-word">mentor</span><span class="dot"></span><span
+          class="tm">™</span></a>
+      <nav>
+        <a href="#courses">Workshops</a>
+        <a href="#why">Why us</a>
+        <a href="#founder">Founder</a>
+        <a href="#faq">FAQ</a>
+        <a class="nav-cta" href="#courses">View workshops</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div class="badge"><span class="pulse-dot"></span> Live cohorts · May 2026</div>
+      <h1>Learn AI in 90 minutes,<br>on the <span class="hand-accent">weekend</span> you already have.</h1>
+      <p class="sub">Live AI workshops built around what you actually do at work. Five workshops, five professions. Pick
+        yours.</p>
+      <div class="hero-pills">
+        <div class="hero-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <circle cx="12" cy="12" r="9" />
+            <path d="M12 7v5l3 3" />
+          </svg>90-min main session · live on Zoom</div>
+        <div class="hero-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M21 12a9 9 0 11-3.5-7.1M21 5v5h-5" />
+          </svg>7-day refund</div>
+        <div class="hero-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M15 4H6a2 2 0 00-2 2v12a2 2 0 002 2h12a2 2 0 002-2V9z" />
+            <path d="M14 4v5h5" />
+          </svg>Article + recording in 24h</div>
+      </div>
+      <div class="hero-cta-block">
+        <a class="btn-gold" href="#courses">Pick your workshop <span class="arrow">→</span></a>
+        <a class="btn-ghost" href="#founder">Meet the founder</a>
+      </div>
+      <div class="hero-trust">
+        <span>By a builder at <strong>Google</strong></span>
+        <span class="sep">·</span>
+        <span><strong>JPMorgan</strong></span>
+        <span class="sep">·</span>
+        <span><strong>Microsoft-acquired AI startup</strong></span>
+        <span class="sep">·</span>
+        <span><strong>21K+</strong> trained</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="courses-section" id="courses">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow" style="justify-content: center;">Workshops · May 2026</div>
+        <h2>Live workshops for <span class="hand-accent">working professionals.</span></h2>
+        <p class="sub">No watered-down "AI for everyone" content. Each workshop is built around the specific
+          deliverables and tools of one profession.</p>
+      </div>
+      <div class="course-tabs">
+        <button class="course-tab active" data-filter="all">All workshops</button>
+        <button class="course-tab" data-filter="finance">Finance &amp; CA</button>
+        <button class="course-tab" data-filter="growth">Marketing &amp; growth</button>
+        <button class="course-tab" data-filter="tech">Engineering</button>
+        <button class="course-tab" data-filter="general">Working professionals</button>
+      </div>
+      <div class="course-grid">
+        <a class="course-card ca" data-cat="finance" href="/course/ai-mastery-for-chartered-accountants.html">
+          <div class="card-image"><span class="icon-block"><svg viewBox="0 0 24 24">
+                <path d="M4 4h16v16H4z" />
+                <path d="M8 8h8M8 12h5M8 16h8" />
+              </svg></span><span class="new-tag">Live this week</span>
+            <h3>AI for Chartered <span class="h-accent">Accountants.</span></h3>
+          </div>
+          <div class="card-body">
+            <div class="meta-row"><span class="pill live">● Live cohort</span><span class="pill">90 min</span><span
+                class="pill">In English</span></div>
+            <p class="desc">MIS reports, audit memos, GST notices, client commentary — built live. The workflows another
+              CA firm is already using.</p>
+            <div class="footer-row">
+              <div class="price-block"><span class="price-now">₹249</span><span class="price-was">₹1,499</span></div>
+              <span class="view-link">View workshop →</span>
+            </div>
+          </div>
+        </a>
+        <a class="course-card finance" data-cat="finance" href="/course/ai-mastery-for-finance-professionals.html">
+          <div class="card-image"><span class="icon-block"><svg viewBox="0 0 24 24">
+                <path d="M3 17l6-6 4 4 8-8" />
+                <path d="M14 7h7v7" />
+              </svg></span><span class="new-tag">Live this week</span>
+            <h3>AI for Finance <span class="h-accent">Professionals.</span></h3>
+          </div>
+          <div class="card-body">
+            <div class="meta-row"><span class="pill live">● Live cohort</span><span class="pill">90 min</span><span
+                class="pill">In English</span></div>
+            <p class="desc">Models, board decks, variance commentary, investor updates — automated end-to-end. For CFOs,
+              FP&amp;A leads, controllers.</p>
+            <div class="footer-row">
+              <div class="price-block"><span class="price-now">₹249</span><span class="price-was">₹1,499</span></div>
+              <span class="view-link">View workshop →</span>
+            </div>
+          </div>
+        </a>
+        <a class="course-card marketer" data-cat="growth" href="/course/ai-mastery-for-marketers.html">
+          <div class="card-image"><span class="icon-block"><svg viewBox="0 0 24 24">
+                <path
+                  d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z" />
+              </svg></span><span class="new-tag">Live this week</span>
+            <h3>AI for <span class="h-accent">Marketers.</span></h3>
+          </div>
+          <div class="card-body">
+            <div class="meta-row"><span class="pill live">● Live cohort</span><span class="pill">90 min</span><span
+                class="pill">In English</span></div>
+            <p class="desc">Briefs, ad copy variants, campaign reports, content engines. The 6 AI workflows top
+              marketers actually chain together.</p>
+            <div class="footer-row">
+              <div class="price-block"><span class="price-now">₹249</span><span class="price-was">₹1,499</span></div>
+              <span class="view-link">View workshop →</span>
+            </div>
+          </div>
+        </a>
+        <a class="course-card professional" data-cat="general" href="/course/ai-mastery-for-working-professionals.html">
+          <div class="card-image"><span class="icon-block">W.</span><span class="new-tag">Live this week</span>
+            <h3>AI for Working <span class="h-accent">Professionals.</span></h3>
+          </div>
+          <div class="card-body">
+            <div class="meta-row"><span class="pill live">● Live cohort</span><span class="pill">90 min</span><span
+                class="pill">In English</span></div>
+            <p class="desc">Reports, decks, meeting notes, email drafts. The work that fills 60% of your day —
+              compressed by AI.</p>
+            <div class="footer-row">
+              <div class="price-block"><span class="price-now">₹249</span><span class="price-was">₹1,499</span></div>
+              <span class="view-link">View workshop →</span>
+            </div>
+          </div>
+        </a>
+        <a class="course-card engineer" data-cat="tech" href="/course/ai-mastery-for-software-engineers.html">
+          <div class="card-image"><span class="icon-block">E.</span><span class="new-tag">Live this week</span>
+            <h3>AI for Software <span class="h-accent">Engineers.</span></h3>
+          </div>
+          <div class="card-body">
+            <div class="meta-row"><span class="pill live">● Live cohort</span><span class="pill">90 min</span><span
+                class="pill">In English</span></div>
+            <p class="desc">Cursor, Claude Code, agents, eval loops. The spec-to-PR workflow that closes the gap with
+              juniors using AI.</p>
+            <div class="footer-row">
+              <div class="price-block"><span class="price-now">₹249</span><span class="price-was">₹1,499</span></div>
+              <span class="view-link">View workshop →</span>
+            </div>
+          </div>
+        </a>
+        <a class="course-card founder" data-cat="general" href="/course/ai-mastery-for-founders.html"
+          style="pointer-events: auto;">
+          <div class="card-image" style="background: linear-gradient(135deg, #5C1620 0%, #B89043 100%);"><span
+              class="icon-block" style="color: var(--gold);">F.</span><span class="new-tag"
+              style="background: #FDF9F3; color: var(--maroon-deep);">New · launching 24 May</span>
+            <h3>AI for Founders &amp; <span class="h-accent">Operators.</span></h3>
+          </div>
+          <div class="card-body">
+            <div class="meta-row"><span class="pill live">● Next cohort</span><span class="pill">90 min</span><span
+                class="pill">In English</span></div>
+            <p class="desc">Ops docs, hiring JDs, investor updates, SOPs, vendor follow-ups. The 6 AI workflows that
+              compress a founder's "8 hats" into a single weekend setup.</p>
+            <div class="footer-row">
+              <div class="price-block"><span class="price-now">₹249</span><span class="price-was">₹1,499</span></div>
+              <span class="view-link">View workshop →</span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="why-section" id="why">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow" style="justify-content: center;">Why us</div>
+        <h2>Why <span class="hand-accent">Weekend Mentor?</span></h2>
+        <p class="sub">Most AI courses are made by content creators. This one's made by a builder. Here's what that
+          means.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <circle cx="12" cy="12" r="9" />
+              <path d="M12 7v5l3 3" />
+            </svg></div>
+          <h3>Live, not recorded.</h3>
+          <p>Real cohorts on Zoom. Ask "what about my specific case?" and get a real answer the same minute.</p>
+        </div>
+        <div class="why-card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M15 4H6a2 2 0 00-2 2v12a2 2 0 002 2h12a2 2 0 002-2V9z" />
+              <path d="M14 4v5h5" />
+            </svg></div>
+          <h3>Article + recording within 24h.</h3>
+          <p>After every workshop you get a written guide of what we covered, plus the full recording. Yours for 1 year.
+          </p>
+        </div>
+        <div class="why-card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M3 17l6-6 4 4 8-8" />
+              <path d="M14 7h7v7" />
+            </svg></div>
+          <h3>Built for your job, not the future.</h3>
+          <p>No "AI will change everything" lectures. Workflows you'll use Monday morning, mapped to your actual
+            deliverables.</p>
+        </div>
+        <div class="why-card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M12 22s8-4 8-12V5l-8-3-8 3v5c0 8 8 12 8 12z" />
+            </svg></div>
+          <h3>By a builder, not a content creator.</h3>
+          <p>Workflows shipped at Google, JPMorgan, a YC startup, and a Microsoft-acquired AI company. Not theory from a
+            podcast.</p>
+        </div>
+        <div class="why-card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <circle cx="9" cy="7" r="3" />
+              <circle cx="17" cy="7" r="3" />
+              <path d="M3 21v-2a4 4 0 014-4h4a4 4 0 014 4v2" />
+            </svg></div>
+          <h3>Profession-specific, not generic.</h3>
+          <p>A CA, a marketer, and an engineer don't need the same AI tutorial. We made five separate workshops because
+            we believe that.</p>
+        </div>
+        <div class="why-card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M21 12a9 9 0 11-3.5-7.1M21 5v5h-5" />
+            </svg></div>
+          <h3>Refundable. 7 days.</h3>
+          <p>Attend the workshop live. If it wasn't worth ₹249, we refund — no questions asked.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="who-section">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow" style="justify-content: center;">Audience</div>
+        <h2>Who is Weekend Mentor <span class="hand-accent">for?</span></h2>
+        <p class="sub">Six kinds of professionals we built these workshops for.</p>
+      </div>
+      <div class="audience-grid">
+        <div class="audience-cell">
+          <h3>Chartered Accountants</h3>
+          <p>Articled assistants and practising CAs who still build MIS in Excel at 11 PM.</p>
+        </div>
+        <div class="audience-cell">
+          <h3>Finance Professionals</h3>
+          <p>CFOs, FP&amp;A leads, controllers, and analysts running recurring deliverables.</p>
+        </div>
+        <div class="audience-cell">
+          <h3>Marketers</h3>
+          <p>Performance marketers, content leads, brand managers, and freelance marketers with clients.</p>
+        </div>
+        <div class="audience-cell">
+          <h3>Working Professionals</h3>
+          <p>Analysts, PMs, ops leads, consultants — anyone producing reports, emails, decks, and status updates.</p>
+        </div>
+        <div class="audience-cell">
+          <h3>Software Engineers</h3>
+          <p>Mid-to-senior engineers who want to close the gap on juniors shipping with AI.</p>
+        </div>
+        <div class="audience-cell">
+          <h3>Career switchers</h3>
+          <p>People in roles AI is reshaping fast — and who want to stay ahead, not behind.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="founder-section" id="founder">
+    <div class="wrap">
+      <div class="eyebrow on-dark">Meet the founder</div>
+      <div class="founder-grid">
+        <div class="founder-photo">
+          <img src="/images/founder.png" alt="Charan — Founder, Weekend Mentor" loading="lazy">
+
+        </div>
+        <div class="founder-content">
+          <h2>I've shipped AI at companies <span class="hand-accent">you've heard of.</span> Now I teach.</h2>
+          <p class="bio">I'm <strong>Charan</strong>. Over 4+ years I've shipped production AI and backend systems
+            at Google, JPMorgan (17x improvement on credit-decisioning APIs), a YC W23 fintech, and an AI startup that
+            was acquired by Microsoft.</p>
+          <p class="bio">Today I build <strong>AI-native, multi-architecture companies for different
+              professionals</strong> — and have onboarded <strong>13,000+ brands</strong> on an analytical platform,
+            growing them to <strong>200x of their existing revenues</strong>. I'm also the founder of
+            <strong>ElevateBox</strong>, where we've trained 21,000+ students across 50+ premier
+            institutions — with an 85% completion rate vs the 15% industry average.
+          </p>
+          <p class="bio">Weekend Mentor exists because most AI courses teach you to chat with ChatGPT. The gap between
+            that and actually deploying AI in your work has become career-defining. These workshops close that gap, one
+            profession at a time.</p>
+          <div class="founder-stats">
+            <div class="stat">
+              <div class="stat-num">21K+</div>
+              <div class="stat-label">Students trained</div>
+            </div>
+            <div class="stat">
+              <div class="stat-num">50+</div>
+              <div class="stat-label">Premier institutions</div>
+            </div>
+            <div class="stat">
+              <div class="stat-num">8+</div>
+              <div class="stat-label">Products shipped</div>
+            </div>
+            <div class="stat">
+              <div class="stat-num">40+</div>
+              <div class="stat-label">Startups supported</div>
+            </div>
+          </div>
+          <div class="founder-cta-row">
+            <a class="linkedin-btn" href="https://www.linkedin.com/in/charann06" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+              </svg>
+              View full profile on LinkedIn
+            </a>
+            <a class="btn-ghost" href="#courses" style="color: var(--cream); border-color: rgba(253,249,243,0.3);">View
+              workshops →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonials-section">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow" style="justify-content: center;">From the cohorts</div>
+        <h2>What working pros are <span class="hand-accent">saying.</span></h2>
+      </div>
+      <div class="testimonial-grid">
+        <div class="t-card">
+          <div class="stars">★★★★★</div>
+          <p class="quote">"The MIS workflow alone saved me 6 hours last week. Forwarded the recording to two articled
+            assistants the same evening."</p>
+          <div class="who">
+            <div class="avatar">K</div>
+            <div>
+              <div class="name">CA Keshav M.</div>
+              <div class="role">Lead · Finance &amp; Accounts</div>
+            </div>
+          </div>
+        </div>
+        <div class="t-card">
+          <div class="stars">★★★★★</div>
+          <p class="quote">"My team built 28 ad variants in an hour after this. We used to do 5 in a day. The math is
+            wild."</p>
+          <div class="who">
+            <div class="avatar">N</div>
+            <div>
+              <div class="name">Nisha P.</div>
+              <div class="role">Performance Lead</div>
+            </div>
+          </div>
+        </div>
+        <div class="t-card">
+          <div class="stars">★★★★★</div>
+          <p class="quote">"I'd been using Cursor for 6 months. The spec-to-PR loop unlocked a whole gear. Real 3x on
+            feature throughput."</p>
+          <div class="who">
+            <div class="avatar">N</div>
+            <div>
+              <div class="name">Nikhil R.</div>
+              <div class="role">Sr. Engineer · Series B</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="students-count-strip"><span class="num">21,000+</span>
+        <div class="label">Working professionals trained · across 50+ institutions</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq-section" id="faq">
+    <div class="wrap-narrow">
+      <div class="section-head" style="text-align: left;">
+        <div class="eyebrow">FAQ</div>
+        <h2>The <span class="hand-accent">honest</span> questions.</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item"><button class="faq-q">Are the workshops actually live?</button>
+          <div class="faq-a">Yes. Each workshop runs as two live sessions on Zoom — a Thursday intro and a Saturday main
+            workshop. You attend either one (not both) at the same ₹249 fee. Most people attend Saturday; Thursday is
+            for those who want a sneak peek.</div>
+        </div>
+        <div class="faq-item"><button class="faq-q">What's the difference between Thursday and Saturday?</button>
+          <div class="faq-a">Thursday is the intro masterclass — 60 minutes of overview, demos, and Q&amp;A. Saturday is
+            the full hands-on workshop — 90 minutes building real workflows on your laptop. They are not the same
+            content. Pick whichever fits your schedule.</div>
+        </div>
+        <div class="faq-item"><button class="faq-q">Do I get the recording and notes?</button>
+          <div class="faq-a">Yes — within 24 hours of the Saturday session, you get a written article summarising what
+            we covered, plus the full recording. Yours for 1 year.</div>
+        </div>
+        <div class="faq-item"><button class="faq-q">Is the ₹249 refundable?</button>
+          <div class="faq-a">Yes. Attend the workshop live. If it wasn't worth ₹249, email within 7 days for a full
+            refund — no questions asked.</div>
+        </div>
+        <div class="faq-item"><button class="faq-q">Do I need any AI background?</button>
+          <div class="faq-a">No. We assume zero prior experience. If you can use Excel and email, you're set. The first
+            10 minutes cover the basics.</div>
+        </div>
+        <div class="faq-item"><button class="faq-q">Will I get a certificate?</button>
+          <div class="faq-a">Yes — a Weekend Mentor Certificate of Completion, sent within 48 hours. Recognition of
+            attendance, not a regulatory credential.</div>
+        </div>
+        <div class="faq-item"><button class="faq-q">Can I enroll in multiple workshops?</button>
+          <div class="faq-a">Absolutely. Some people in finance also lead marketing for their firm. No limit on how many
+            you can take.</div>
+        </div>
+        <div class="faq-item"><button class="faq-q">Will there be an upsell?</button>
+          <div class="faq-a">Yes, and we'll be straight about it. The last 10 minutes of the main workshop introduce our
+            4-week deeper program (₹1,499). Zero pressure. The 90-minute workshop stands on its own.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="final-cta">
+    <div class="wrap-narrow">
+      <div class="eyebrow">Pick yours</div>
+      <h2>One weekend. One workshop. <span class="hand-accent">One new skill.</span></h2>
+      <p>Five workshops. Five professions. ₹249 each. Refundable. Live this weekend.</p>
+      <a class="btn-gold" href="#courses">View all workshops <span class="arrow">→</span></a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="brand-block">
+          <div class="brand-line">weekend<span class="gold-word">mentor</span>.</div>
+          <p>Live AI workshops for working professionals. Built by a builder, not a content creator.</p>
+        </div>
+        <div>
+          <h4>Workshops</h4>
+          <ul>
+            <li><a href="/course/ai-mastery-for-chartered-accountants.html">For CAs</a></li>
+            <li><a href="/course/ai-mastery-for-finance-professionals.html">For finance pros</a></li>
+            <li><a href="/course/ai-mastery-for-marketers.html">For marketers</a></li>
+            <li><a href="/course/ai-mastery-for-working-professionals.html">For working pros</a></li>
+            <li><a href="/course/ai-mastery-for-software-engineers.html">For engineers</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#founder">Founder</a></li>
+            <li><a href="https://www.linkedin.com/in/charann06" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="#why">Why us</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Terms</a></li>
+            <li><a href="#">Refund policy</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Weekend Mentor</span>
+        <span>Built in Hyderabad · Shipped on weekends</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('click', (e) => {
+      if (e.target.classList.contains('faq-q')) {
+        e.target.classList.toggle('open');
+        e.target.nextElementSibling.classList.toggle('open');
+      }
+      if (e.target.classList.contains('course-tab')) {
+        document.querySelectorAll('.course-tab').forEach(b => b.classList.remove('active'));
+        e.target.classList.add('active');
+        const filter = e.target.dataset.filter;
+        document.querySelectorAll('.course-card').forEach(card => {
+          card.style.display = (filter === 'all' || card.dataset.cat === filter) ? '' : 'none';
+        });
+      }
+    });
+  </script>
+
+<script src="/enroll.js"></script>
+</body>
+
+</html>
